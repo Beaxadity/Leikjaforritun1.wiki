@@ -26,4 +26,4 @@ Svör:
 Inspector er til að breyta einkennum hjá hutum
 
 
-Myndband: 
+Myndband: https://www.youtube.com/watch?v=IwYZWmsBF_M&feature=youtu.be
